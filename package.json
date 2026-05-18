@@ -1,0 +1,26 @@
+{
+  "name": "dota2-gsi-recorder",
+  "version": "0.1.0",
+  "description": "Raw Dota 2 Game State Integration recorder for building and testing GSI libraries.",
+  "type": "module",
+  "main": "src/server.js",
+  "bin": {
+    "dota2-gsi-recorder": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "smoke": "node scripts/smoke-test.js",
+    "summarize": "node scripts/summarize-recording.js"
+  },
+  "keywords": [
+    "dota",
+    "dota2",
+    "gsi",
+    "gamestate",
+    "recorder"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
